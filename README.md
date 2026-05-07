@@ -17,9 +17,6 @@ This dashboard was built as part of a group project to track and analyse hybrid 
 - Real time data updates via Power Automate
 - Clean and intuitive dashboard layout for non-technical stakeholders
 
-## Screenshots
-*(Screenshots coming soon)*
-
 ## Contributors
 - Shairvi Ajmera
 - Prateek Gaba

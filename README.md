@@ -17,6 +17,13 @@ This dashboard was built as part of a group project to track and analyse hybrid 
 - Real time data updates via Power Automate
 - Clean and intuitive dashboard layout for non-technical stakeholders
 
+## Screenshots
+
+### Page 1 — Learning Impact Overview
+![Dashboard Page 1](dashboard-page1.png)
+### Page 2 — Mental Wellbeing & Challenges
+![Dashboard Page 2](dashboard-page2.png)
+
 ## Contributors
 - Shairvi Ajmera
 - Prateek Gaba

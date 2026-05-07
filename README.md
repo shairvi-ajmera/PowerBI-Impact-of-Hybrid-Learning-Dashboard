@@ -20,9 +20,9 @@ This dashboard was built as part of a group project to track and analyse hybrid 
 ## Screenshots
 
 ### Page 1 — Learning Impact Overview
-![Dashboard Page 1](dashboard-page1.png)
+![Dashboard Page 1](Dashboard-Page1.png)
 ### Page 2 — Mental Wellbeing & Challenges
-![Dashboard Page 2](dashboard-page2.png)
+![Dashboard Page 2](Dashboard-Page2.png)
 
 ## Contributors
 - Shairvi Ajmera
